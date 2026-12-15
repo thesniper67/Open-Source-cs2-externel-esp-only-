@@ -1,0 +1,28 @@
+{
+    "source":  {
+                   "repository":  "https://github.com/a2x/cs2-dumper",
+                   "commit":  "1ad41d1083489663dfba419a0ca06cb2f9e27e96",
+                   "build":  14201,
+                   "dumpedAt":  "2026-12-08T19:37:53.981484600+00:00"
+               },
+    "client":  {
+                   "dwEntityList":  40977840,
+                   "dwLocalPlayerController":  39019264,
+                   "dwLocalPlayerPawn":  39185080,
+                   "dwViewMatrix":  39207888
+               },
+    "engine":  {
+                   "dwBuildNumber":  7023896
+               },
+    "fields":  {
+                   "m_hPlayerPawn":  2348,
+                   "m_iszPlayerName":  1788,
+                   "m_iHealth":  844,
+                   "m_lifeState":  852,
+                   "m_iTeamNum":  999,
+                   "m_pGameSceneNode":  816,
+                   "m_vecAbsOrigin":  200,
+                   "m_bDormant":  259,
+                   "m_vecViewOffset":  3936
+               }
+}
